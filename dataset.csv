@@ -1,0 +1,501 @@
+End_User_ID,Customer_ID,Customer_Init_Date,Department,Address,City,Zip_Code,Customer,Comments,State,Number_of_EUs,Title,Unsubscribe,AccessMember,Lead Source,status
+EU_000001,CUST_5722,2024-12-21,Automotive,679 IT Hub,Pune,411014,True,Demo scheduled,Maharashtra,2,Technical Manager,False,False,I&D,Qualified
+EU_000002,CUST_8242,2024-12-04,Electrical,779 Tech Park,Delhi,110025,True,Quote provided,Haryana,3,Technical Manager,False,False,CM-WB,Qualified
+EU_000003,CUST_7684,2024-12-01,Electronics,96 Industrial Area,Mumbai,400070,True,Demo scheduled,Maharashtra,2,Development Engineer,False,True,CD,Open
+EU_000004,CUST_7284,2024-12-24,Energy,196 Corporate Plaza,Hyderabad,500032,True,,Telangana,2,Lead Engineer,False,False,Conf,Open
+EU_000005,CUST_3434,2024-12-09,R&D,458 Corporate Plaza,Ahmedabad,861319,False,Quote provided,Gujarat,10,Technical,False,False,CD,Open
+EU_000006,CUST_7246,2024-12-08,Energy,396 Industrial Area,Kolkata,699573,False,Initial contact,West Bengal,3,Technical Manager,False,False,I&D,Qualified
+EU_000007,CUST_8692,2024-12-08,R&D,801 Business District,Pune,411001,False,Price negotiation,Maharashtra,15,Research,False,False,Del-Exb,Qualified
+EU_000008,CUST_4727,2024-12-05,Automotive,765 Tech Park,Thiruvananthapuram,667296,False,Initial contact,Kerala,2,Structural Engineer,False,False,Others,Won
+EU_000009,CUST_3950,2024-12-24,Energy,175 Industrial Area,Bengaluru,560025,True,Price negotiation,Karnataka,15,Principal Engineer,False,True,CD,Lost
+EU_000010,CUST_3588,2024-12-04,Mechanical,76 IT Hub,Mumbai,400051,False,Price negotiation,Maharashtra,8,Scientist,False,False,CM-WB,Open
+EU_000011,CUST_6881,2024-12-22,Electrical,589 Business District,Hyderabad,500008,False,Initial contact,Telangana,15,Test Engineer,False,True,Int-WB,Qualified
+EU_000012,CUST_5106,2024-12-24,Energy,695 Industrial Area,Ahmedabad,913423,True,Technical discussion,Gujarat,1,Quality Engineer,False,False,Others,Open
+EU_000013,CUST_6994,2024-12-29,Energy,544 Corporate Plaza,Noida,201305,False,,Haryana,3,Development Engineer,False,False,IN-Exb,Open
+EU_000014,CUST_7511,2024-12-18,Automotive,991 Corporate Plaza,Coimbatore,943298,False,Initial contact,Tamil Nadu,15,Leadership,True,False,Conf,Open
+EU_000015,CUST_6374,2024-12-03,Manufacturing,938 Corporate Plaza,Mumbai,400051,True,Technical discussion,Maharashtra,2,Development Engineer,False,False,CM-WB,Open
+EU_000016,CUST_2592,2025-01-19,Mechanical,241 Corporate Plaza,Bengaluru,560002,True,Demo scheduled,Karnataka,20,Research,False,False,Int-WB,Lost
+EU_000017,CUST_8264,2025-01-14,Electronics,456 Industrial Area,Noida,201309,False,Initial contact,Haryana,10,Project Manager,False,False,Others,Qualified
+EU_000018,CUST_6464,2025-01-02,Sales/Management,250 Industrial Area,Bengaluru,560034,True,Initial contact,Karnataka,5,Engineering,False,True,Conf,Lost
+EU_000019,CUST_2801,2025-01-01,Automotive,677 Tech Park,Indore,102973,True,Initial contact,Madhya Pradesh,10,Program Manager,False,True,Int-WB,Open
+EU_000020,CUST_8802,2025-01-03,Process Engineering,460 Business District,Hyderabad,500001,True,Demo scheduled,Telangana,5,Senior Engineer,False,True,CM-WB,Open
+EU_000021,CUST_8267,2025-01-07,Mechanical,76 Tech Park,Bengaluru,560001,False,Price negotiation,Karnataka,3,Technical Manager,False,False,Partners,Open
+EU_000022,CUST_4522,2025-01-08,R&D,441 IT Hub,Chennai,600032,True,Demo scheduled,Tamil Nadu,10,Development Engineer,False,False,Partners,Won
+EU_000023,CUST_2527,2025-01-17,Manufacturing,443 Tech Park,Hyderabad,500089,False,,Telangana,3,Senior Engineer,False,False,Del-Exb,Won
+EU_000024,CUST_2697,2025-01-20,Mechanical,592 Corporate Plaza,Mumbai,400059,True,Follow-up required,Maharashtra,20,Simulation Engineer,False,True,Conf,Open
+EU_000025,CUST_1430,2025-01-01,Process Engineering,624 Business District,Hyderabad,500081,True,Follow-up required,Telangana,8,Other,False,False,Conf,Open
+EU_000026,CUST_2503,2025-01-18,Energy,765 Corporate Plaza,Bangalore,560068,True,Demo scheduled,Karnataka,15,Engineering,False,True,Conf,Open
+EU_000027,CUST_1815,2025-01-07,Automotive,691 Tech Park,Indore,725185,False,Demo scheduled,Madhya Pradesh,15,Quality Engineer,False,False,Partners,Open
+EU_000028,CUST_8972,2025-01-23,Mechanical,540 Business District,Chennai,600001,True,Follow-up required,Tamil Nadu,15,Test Engineer,False,True,Others,Lost
+EU_000029,CUST_8055,2025-01-21,Simulation,180 Industrial Area,Bangalore,560002,False,Price negotiation,Karnataka,5,Technical Manager,False,False,I&D,Qualified
+EU_000030,CUST_7626,2025-01-23,Mechanical,727 IT Hub,Delhi,110001,False,Initial contact,Haryana,15,Test Engineer,False,True,IN-Exb,Qualified
+EU_000031,CUST_9584,2025-01-18,Automotive,81 IT Hub,Coimbatore,192410,False,Technical discussion,Tamil Nadu,10,Senior Manager,False,True,I&D,Won
+EU_000032,CUST_4232,2025-01-14,Energy,178 Corporate Plaza,Bangalore,560025,True,,Karnataka,2,FEA Engineer,False,False,IN-Exb,Qualified
+EU_000033,CUST_8682,2025-01-08,Simulation,453 Business District,Chennai,600119,False,Price negotiation,Tamil Nadu,1,Senior Engineer,False,True,CSR-Act,Qualified
+EU_000034,CUST_9307,2025-01-15,Process Engineering,394 IT Hub,Bengaluru,560025,True,Demo scheduled,Karnataka,5,Research,False,False,CV,Lost
+EU_000035,CUST_1641,2025-01-19,Electrical,254 IT Hub,Thiruvananthapuram,208529,False,Price negotiation,Kerala,3,Program Manager,False,False,Partners,Qualified
+EU_000036,CUST_7333,2025-02-09,Electrical,291 Business District,Indore,154909,True,Quote provided,Madhya Pradesh,2,Development Engineer,False,True,Conf,Open
+EU_000037,CUST_3093,2025-02-26,Mechanical,687 Corporate Plaza,Kochi,235215,True,Technical discussion,Kerala,15,Propulsion Engineer,False,True,Conf,Open
+EU_000038,CUST_3538,2025-02-28,Energy,80 Business District,Bangalore,560025,True,Price negotiation,Karnataka,1,Lead Engineer,False,True,Int-WB,Qualified
+EU_000039,CUST_4891,2025-02-01,Manufacturing,993 IT Hub,Bangalore,560100,False,,Karnataka,20,Simulation Engineer,False,True,CSR-Act,Qualified
+EU_000040,CUST_9239,2025-02-25,Manufacturing,541 IT Hub,Kolkata,485709,True,,West Bengal,5,Simulation,False,True,CSR-Act,Won
+EU_000041,CUST_5469,2025-02-26,Electrical,461 Corporate Plaza,Hyderabad,500081,True,,Telangana,15,Program Manager,True,False,Conf,Won
+EU_000042,CUST_6221,2025-02-06,Energy,954 Tech Park,Pune,411045,False,,Maharashtra,3,Manager,False,False,CM-WB,Lost
+EU_000043,CUST_9991,2025-02-23,Mechanical,963 Corporate Plaza,Thiruvananthapuram,570392,False,Initial contact,Kerala,8,Lead Engineer,False,True,Others,Lost
+EU_000044,CUST_4963,2025-02-14,Process Engineering,736 Industrial Area,Chennai,600032,False,Demo scheduled,Tamil Nadu,1,Design Engineer,False,True,Int-WB,Qualified
+EU_000045,CUST_9312,2025-02-11,Electronics,806 Corporate Plaza,Mumbai,400001,True,Demo scheduled,Maharashtra,20,Scientist,False,False,CSR-Act,Won
+EU_000046,CUST_3185,2025-02-09,R&D,46 Business District,Bengaluru,560025,False,,Karnataka,3,Procurement,False,False,CM-WB,Qualified
+EU_000047,CUST_4268,2025-02-05,Electronics,908 Tech Park,Bangalore,560001,False,Quote provided,Karnataka,15,Assistant Manager,False,False,CSR-Act,Won
+EU_000048,CUST_7029,2025-02-07,R&D,448 IT Hub,Kolkata,400009,False,Demo scheduled,West Bengal,10,Technical Lead,False,False,CM-WB,Qualified
+EU_000049,CUST_9937,2025-02-25,Electrical,301 Business District,Chennai,600028,True,Initial contact,Tamil Nadu,10,Program Manager,False,False,CD,Qualified
+EU_000050,CUST_1939,2025-02-11,Manufacturing,77 IT Hub,Pune,411014,False,Price negotiation,Maharashtra,3,Sales,False,True,Int-WB,Qualified
+EU_000051,CUST_1530,2025-02-04,Simulation,620 Industrial Area,Bengaluru,560002,False,Quote provided,Karnataka,10,Test Engineer,False,True,Int-WB,Lost
+EU_000052,CUST_9176,2025-02-03,Electrical,531 IT Hub,Pune,411014,True,Quote provided,Maharashtra,8,Program Manager,False,True,Int-WB,Open
+EU_000053,CUST_2438,2025-02-13,Mechanical,830 Business District,Pune,411006,False,Technical discussion,Maharashtra,2,Chief Engineer,False,False,CSR-Act,Lost
+EU_000054,CUST_1430,2025-02-04,Automotive,370 Corporate Plaza,Gurgaon,122022,False,Demo scheduled,Haryana,3,Technical Manager,False,True,I&D,Open
+EU_000055,CUST_3053,2025-02-12,Mechanical,996 Business District,Mumbai,400093,True,Demo scheduled,Maharashtra,20,Research,False,False,Web,Lost
+EU_000056,CUST_3697,2025-02-28,Automotive,166 Business District,Gurgaon,122022,True,Quote provided,Haryana,8,Structural Engineer,False,False,WWS,Open
+EU_000057,CUST_3526,2025-02-12,R&D,176 Corporate Plaza,Hyderabad,500081,False,,Telangana,1,Test Engineer,False,True,I&D,Won
+EU_000058,CUST_9938,2025-02-20,R&D,297 Business District,Indore,377511,False,Follow-up required,Madhya Pradesh,15,Technical Manager,False,True,CM-WB,Won
+EU_000059,CUST_6658,2025-02-09,Manufacturing,999 IT Hub,Pune,411028,True,,Maharashtra,10,Propulsion Engineer,False,True,Conf,Lost
+EU_000060,CUST_7850,2025-02-26,Automotive,255 Industrial Area,Hyderabad,500032,False,Price negotiation,Telangana,10,Senior Manager,True,False,CV,Qualified
+EU_000061,CUST_4524,2025-03-02,Process Engineering,598 Business District,Hyderabad,500032,True,Initial contact,Telangana,8,CAE Engineer,False,False,CSR-Act,Won
+EU_000062,CUST_1838,2025-03-24,R&D,584 Corporate Plaza,Kochi,240440,True,Quote provided,Kerala,8,Senior Manager,False,False,Int-WB,Won
+EU_000063,CUST_4261,2025-03-15,Manufacturing,617 Corporate Plaza,Bengaluru,560034,False,Price negotiation,Karnataka,1,Management,True,False,IN-Exb,Qualified
+EU_000064,CUST_3662,2025-03-18,Electrical,403 Corporate Plaza,Bangalore,560068,False,Price negotiation,Karnataka,10,Procurement,False,False,CM-WB,Open
+EU_000065,CUST_8775,2025-03-04,Mechanical,272 Corporate Plaza,Bengaluru,560025,True,Technical discussion,Karnataka,1,Manager,False,True,CV,Qualified
+EU_000066,CUST_7861,2025-03-30,Automotive,156 IT Hub,Mumbai,400013,True,Demo scheduled,Maharashtra,20,Propulsion Engineer,False,True,CM-WB,Lost
+EU_000067,CUST_8531,2025-03-13,Process Engineering,935 Corporate Plaza,Chennai,600028,False,Price negotiation,Tamil Nadu,10,Program Manager,False,False,Int-WB,Qualified
+EU_000068,CUST_9011,2025-03-03,Electronics,325 IT Hub,Bangalore,560025,False,Price negotiation,Karnataka,8,Leadership,False,False,Partners,Open
+EU_000069,CUST_8849,2025-03-18,Mechanical,220 Industrial Area,Gurgaon,122001,False,Price negotiation,Haryana,8,Sales,True,True,Others,Lost
+EU_000070,CUST_1084,2025-03-10,Energy,988 Corporate Plaza,Bengaluru,560001,True,Demo scheduled,Karnataka,20,Lead Engineer,False,True,IN-Exb,Open
+EU_000071,CUST_3868,2025-03-27,Sales/Management,428 Industrial Area,Mumbai,400001,True,,Maharashtra,15,Assistant Manager,False,True,CM-WB,Open
+EU_000072,CUST_9590,2025-03-21,Electronics,506 Industrial Area,Delhi,110048,False,Quote provided,Haryana,5,Development Engineer,False,False,Web,Qualified
+EU_000073,CUST_3875,2025-03-20,R&D,626 IT Hub,Mumbai,400013,False,Price negotiation,Maharashtra,10,Project Manager,True,True,Web,Qualified
+EU_000074,CUST_5947,2025-03-29,Manufacturing,597 Corporate Plaza,Bangalore,560001,True,Quote provided,Karnataka,10,Procurement,False,True,Del-Exb,Won
+EU_000075,CUST_7021,2025-03-28,Electrical,630 Industrial Area,Bangalore,560034,True,Follow-up required,Karnataka,20,Structural Engineer,False,False,CM-WB,Qualified
+EU_000076,CUST_6927,2025-03-12,Electronics,80 Corporate Plaza,Kolkata,898867,True,Initial contact,West Bengal,5,Design Engineer,False,True,Web,Open
+EU_000077,CUST_1911,2025-03-19,Electrical,465 Industrial Area,Thiruvananthapuram,221886,False,Demo scheduled,Kerala,1,Technical,False,False,CM-WB,Won
+EU_000078,CUST_9866,2025-03-07,Automotive,62 Tech Park,Bengaluru,560100,False,Initial contact,Karnataka,8,Senior Engineer,False,True,IN-Exb,Qualified
+EU_000079,CUST_3178,2025-03-23,Electrical,670 Business District,Pune,411028,True,Follow-up required,Maharashtra,15,Development Engineer,False,True,Others,Won
+EU_000080,CUST_5055,2025-03-03,Process Engineering,472 Business District,Thiruvananthapuram,806215,True,Quote provided,Kerala,5,CAE Engineer,False,True,Others,Qualified
+EU_000081,CUST_1797,2025-03-02,R&D,251 Tech Park,Bengaluru,560002,False,Demo scheduled,Karnataka,5,Quality Engineer,False,True,Web,Open
+EU_000082,CUST_5944,2025-03-22,R&D,898 Industrial Area,Mumbai,400070,True,Demo scheduled,Maharashtra,8,Leadership,False,True,Del-Exb,Qualified
+EU_000083,CUST_7688,2025-03-08,R&D,153 Business District,Bengaluru,560025,False,Follow-up required,Karnataka,20,Principal Engineer,False,True,CSR-Act,Lost
+EU_000084,CUST_6411,2025-03-25,R&D,663 Tech Park,Delhi,110025,False,,Haryana,10,Project Manager,True,True,CSR-Act,Qualified
+EU_000085,CUST_4555,2025-03-10,Process Engineering,491 Industrial Area,Chennai,600001,False,Quote provided,Tamil Nadu,1,Scientist,False,True,CM-WB,Won
+EU_000086,CUST_6269,2025-03-03,R&D,795 Business District,Thiruvananthapuram,354377,False,Demo scheduled,Kerala,10,Scientist,False,False,CV,Qualified
+EU_000087,CUST_1749,2025-03-28,Energy,577 Industrial Area,Mumbai,400059,True,Initial contact,Maharashtra,8,Principal Engineer,False,False,CSR-Act,Lost
+EU_000088,CUST_5216,2025-03-08,Manufacturing,782 IT Hub,Bangalore,560034,False,Demo scheduled,Karnataka,3,Propulsion Engineer,False,False,Web,Lost
+EU_000089,CUST_1794,2025-03-28,R&D,783 Tech Park,Thiruvananthapuram,292988,False,Follow-up required,Kerala,5,Senior Engineer,True,True,WWS,Qualified
+EU_000090,CUST_7739,2025-03-04,Manufacturing,13 Tech Park,Chennai,600119,False,Price negotiation,Tamil Nadu,8,Development Engineer,False,True,I&D,Won
+EU_000091,CUST_2294,2025-03-13,Simulation,383 IT Hub,Bangalore,560002,False,Price negotiation,Karnataka,5,Senior Manager,False,True,CSR-Act,Won
+EU_000092,CUST_1154,2025-03-09,Mechanical,720 Industrial Area,Mumbai,400001,True,Demo scheduled,Maharashtra,15,Assistant Manager,False,False,Int-WB,Won
+EU_000093,CUST_5593,2025-03-15,Electronics,921 Corporate Plaza,Delhi,110008,True,Follow-up required,Delhi,10,Senior Engineer,True,True,IN-Exb,Qualified
+EU_000094,CUST_6435,2025-04-21,Electrical,394 Industrial Area,Ahmedabad,270341,True,Price negotiation,Gujarat,10,Development Engineer,False,True,I&D,Open
+EU_000095,CUST_9038,2025-04-27,Electronics,234 Business District,Chennai,600113,False,Demo scheduled,Tamil Nadu,3,Chief Engineer,False,False,I&D,Open
+EU_000096,CUST_2499,2025-04-12,R&D,6 Business District,Noida,201305,False,Quote provided,Delhi,8,Technical Lead,True,True,Partners,Qualified
+EU_000097,CUST_6315,2025-04-06,Mechanical,885 IT Hub,Chennai,600032,True,Quote provided,Tamil Nadu,15,Quality Engineer,False,True,CM-WB,Lost
+EU_000098,CUST_3390,2025-04-12,Electronics,65 Industrial Area,Bangalore,560100,False,Quote provided,Karnataka,15,Technical Manager,False,True,Conf,Open
+EU_000099,CUST_7483,2025-04-12,Electronics,341 Corporate Plaza,Thiruvananthapuram,722651,False,,Kerala,10,Manager,False,False,Del-Exb,Lost
+EU_000100,CUST_5775,2025-04-07,Electronics,753 IT Hub,Chennai,600119,True,Quote provided,Tamil Nadu,15,Procurement,False,False,Conf,Won
+EU_000101,CUST_4434,2025-04-22,Process Engineering,449 Business District,Kolkata,720995,True,,West Bengal,15,Chief Engineer,False,True,Del-Exb,Open
+EU_000102,CUST_8851,2025-04-09,Electronics,597 IT Hub,Mumbai,400013,False,Price negotiation,Maharashtra,1,Quality Engineer,False,False,CM-WB,Won
+EU_000103,CUST_6432,2025-04-23,Sales/Management,989 IT Hub,Bangalore,560100,True,Initial contact,Karnataka,2,Senior Manager,False,True,CD,Open
+EU_000104,CUST_2712,2025-04-30,Simulation,303 IT Hub,Mumbai,400070,True,Initial contact,Maharashtra,3,Technical,False,False,CD,Lost
+EU_000105,CUST_2885,2025-04-22,Mechanical,24 Business District,Hyderabad,500032,True,Technical discussion,Telangana,3,Assistant Manager,False,True,CV,Lost
+EU_000106,CUST_4053,2025-04-21,Energy,656 IT Hub,Hyderabad,500081,False,Initial contact,Telangana,5,Management,False,False,Partners,Won
+EU_000107,CUST_4063,2025-04-03,Process Engineering,375 Business District,Kolkata,391865,True,Demo scheduled,West Bengal,2,Development Engineer,False,False,CV,Open
+EU_000108,CUST_3826,2025-04-20,R&D,834 Business District,Chennai,600032,True,Technical discussion,Tamil Nadu,3,Other,False,True,CSR-Act,Won
+EU_000109,CUST_7931,2025-04-21,Process Engineering,191 IT Hub,Mumbai,400013,True,Price negotiation,Maharashtra,3,Senior Manager,False,True,Web,Open
+EU_000110,CUST_9281,2025-04-06,Mechanical,669 IT Hub,Indore,156215,False,Technical discussion,Madhya Pradesh,20,Senior Manager,False,False,CD,Lost
+EU_000111,CUST_8492,2025-04-18,Electronics,580 IT Hub,Bengaluru,560002,True,Price negotiation,Karnataka,2,Program Manager,False,False,CV,Won
+EU_000112,CUST_5877,2025-04-24,Energy,896 Tech Park,Thiruvananthapuram,672892,False,Quote provided,Kerala,10,Leadership,False,True,CD,Won
+EU_000113,CUST_3281,2025-04-08,Sales/Management,804 Industrial Area,Kolkata,320073,True,,West Bengal,1,Program Manager,False,False,Int-WB,Lost
+EU_000114,CUST_3221,2025-04-06,Manufacturing,986 IT Hub,Mumbai,400051,True,Quote provided,Maharashtra,3,Research,False,True,WWS,Lost
+EU_000115,CUST_7786,2025-04-15,Mechanical,385 IT Hub,Kolkata,898462,True,Technical discussion,West Bengal,2,FEA Engineer,False,False,CM-WB,Open
+EU_000116,CUST_2037,2025-04-13,R&D,815 Corporate Plaza,Pune,411014,False,Follow-up required,Maharashtra,15,Procurement,False,False,CSR-Act,Open
+EU_000117,CUST_1752,2025-04-09,Electrical,102 IT Hub,Coimbatore,673896,True,Initial contact,Tamil Nadu,3,Engineering,False,True,Partners,Lost
+EU_000118,CUST_2350,2025-04-30,Electrical,381 Industrial Area,Gurgaon,122002,True,Demo scheduled,Haryana,8,FEA Engineer,False,True,Partners,Won
+EU_000119,CUST_1152,2025-04-21,Electronics,9 Business District,Delhi,110025,True,,Delhi,15,Chief Engineer,False,False,I&D,Lost
+EU_000120,CUST_3340,2025-04-23,R&D,71 Corporate Plaza,Mumbai,400001,True,Price negotiation,Maharashtra,3,Lead Engineer,False,True,Del-Exb,Lost
+EU_000121,CUST_3017,2025-04-18,Electrical,604 IT Hub,Indore,819916,False,Demo scheduled,Madhya Pradesh,10,Management,False,True,CSR-Act,Won
+EU_000122,CUST_4366,2025-05-08,Mechanical,531 Corporate Plaza,Chennai,600113,True,Technical discussion,Tamil Nadu,15,Sales,False,True,IN-Exb,Lost
+EU_000123,CUST_6916,2025-05-22,Electronics,957 Business District,Bengaluru,560002,True,Demo scheduled,Karnataka,15,Manager,False,True,IN-Exb,Qualified
+EU_000124,CUST_7520,2025-05-11,Electronics,519 Business District,Noida,201309,False,Demo scheduled,Delhi,15,Assistant Manager,True,False,I&D,Open
+EU_000125,CUST_6081,2025-05-27,Process Engineering,716 IT Hub,Bangalore,560002,True,Initial contact,Karnataka,5,Senior Engineer,False,True,CD,Won
+EU_000126,CUST_3684,2025-05-25,Electronics,509 Business District,Mumbai,400093,False,Follow-up required,Maharashtra,10,Engineering,False,True,IN-Exb,Won
+EU_000127,CUST_9128,2025-05-25,Manufacturing,467 Corporate Plaza,Pune,411014,False,Initial contact,Maharashtra,20,Research,False,True,Conf,Lost
+EU_000128,CUST_1721,2025-05-02,Electronics,880 Tech Park,Bengaluru,560068,True,Initial contact,Karnataka,20,Engineering,False,True,Web,Won
+EU_000129,CUST_5444,2025-05-08,Mechanical,846 Tech Park,Mumbai,400093,False,Initial contact,Maharashtra,1,Propulsion Engineer,True,False,I&D,Qualified
+EU_000130,CUST_5979,2025-05-27,Energy,758 Corporate Plaza,Ahmedabad,443199,True,Demo scheduled,Gujarat,10,Structural Engineer,False,False,IN-Exb,Lost
+EU_000131,CUST_4817,2025-05-02,Mechanical,555 Business District,Vizag,897423,True,Quote provided,Andhra Pradesh,1,Engineering,False,False,CM-WB,Open
+EU_000132,CUST_1719,2025-05-26,Automotive,944 Industrial Area,Chennai,600008,False,Technical discussion,Tamil Nadu,10,Research,False,True,Int-WB,Won
+EU_000133,CUST_4879,2025-05-11,Electronics,299 Business District,Mumbai,400059,False,,Maharashtra,15,Lead Engineer,False,False,Conf,Qualified
+EU_000134,CUST_8365,2025-05-13,Electronics,478 Business District,Bengaluru,560002,False,Initial contact,Karnataka,10,Program Manager,False,True,CD,Open
+EU_000135,CUST_4522,2025-05-09,Manufacturing,856 Business District,Bengaluru,560001,True,Initial contact,Karnataka,5,Assistant Manager,False,False,CV,Won
+EU_000136,CUST_5093,2025-05-03,Mechanical,97 IT Hub,Hyderabad,500008,True,,Telangana,3,Development Engineer,True,True,Web,Lost
+EU_000137,CUST_1357,2025-05-07,Sales/Management,67 Industrial Area,Coimbatore,819622,False,,Tamil Nadu,3,Senior Engineer,False,True,Others,Qualified
+EU_000138,CUST_3831,2025-05-30,Mechanical,363 Industrial Area,Chennai,600032,True,Quote provided,Tamil Nadu,8,Principal Engineer,False,True,Others,Lost
+EU_000139,CUST_3248,2025-05-31,Mechanical,430 Industrial Area,Pune,411028,True,Technical discussion,Maharashtra,1,Senior Manager,False,False,CD,Qualified
+EU_000140,CUST_4588,2025-05-19,Electronics,31 Business District,Chennai,600113,True,,Tamil Nadu,20,Quality Engineer,False,True,Web,Won
+EU_000141,CUST_6813,2025-05-29,Automotive,958 Industrial Area,Bangalore,560025,True,Follow-up required,Karnataka,10,Senior Manager,False,False,Int-WB,Won
+EU_000142,CUST_9882,2025-05-23,Electronics,317 Industrial Area,Coimbatore,695225,False,Initial contact,Tamil Nadu,2,Technical,True,True,CV,Qualified
+EU_000143,CUST_1975,2025-05-11,Automotive,23 Industrial Area,Chennai,600008,True,,Tamil Nadu,2,Procurement,False,False,I&D,Open
+EU_000144,CUST_8157,2025-05-07,R&D,811 IT Hub,Kochi,714483,False,Follow-up required,Kerala,10,Program Manager,False,True,Partners,Open
+EU_000145,CUST_1530,2025-05-21,R&D,187 Corporate Plaza,Ahmedabad,233534,False,,Gujarat,5,Simulation,False,True,CD,Lost
+EU_000146,CUST_6500,2025-05-16,Electronics,458 Tech Park,Bengaluru,560002,False,Follow-up required,Karnataka,5,Senior Engineer,False,False,CSR-Act,Won
+EU_000147,CUST_6754,2025-05-13,R&D,560 IT Hub,Delhi,110025,True,,Haryana,20,Senior Manager,False,True,Web,Qualified
+EU_000148,CUST_7151,2025-05-29,Electronics,165 Tech Park,Bengaluru,560025,True,Quote provided,Karnataka,20,Program Manager,False,False,Del-Exb,Lost
+EU_000149,CUST_9849,2025-05-30,Electronics,272 Business District,Pune,411006,False,Follow-up required,Maharashtra,2,Simulation,False,True,Others,Open
+EU_000150,CUST_3798,2025-05-21,Energy,654 Business District,Bengaluru,560025,True,Demo scheduled,Karnataka,2,Project Manager,False,False,CD,Qualified
+EU_000151,CUST_7052,2025-05-15,Electronics,192 IT Hub,Ahmedabad,195563,True,Quote provided,Gujarat,20,Senior Manager,False,True,CSR-Act,Won
+EU_000152,CUST_4727,2025-06-05,Manufacturing,567 Tech Park,Mumbai,400093,False,,Maharashtra,15,Test Engineer,False,False,Int-WB,Lost
+EU_000153,CUST_3415,2025-06-09,Process Engineering,124 IT Hub,Bengaluru,560034,True,Follow-up required,Karnataka,5,Design Engineer,False,True,Others,Qualified
+EU_000154,CUST_2425,2025-06-05,Sales/Management,398 Corporate Plaza,Mumbai,400059,False,Price negotiation,Maharashtra,10,Senior Engineer,False,False,Others,Qualified
+EU_000155,CUST_2654,2025-06-08,Electronics,805 Business District,Bangalore,560002,False,Demo scheduled,Karnataka,8,Other,False,False,Int-WB,Qualified
+EU_000156,CUST_7484,2025-06-24,R&D,911 Business District,Hyderabad,500032,True,Initial contact,Telangana,20,Assistant Manager,False,False,Others,Open
+EU_000157,CUST_3201,2025-06-18,Process Engineering,308 IT Hub,Ahmedabad,426053,False,Quote provided,Gujarat,15,CAE Engineer,False,True,WWS,Qualified
+EU_000158,CUST_3604,2025-06-18,Electrical,68 Business District,Pune,411057,False,Follow-up required,Maharashtra,1,Scientist,True,True,WWS,Won
+EU_000159,CUST_1500,2025-06-09,R&D,248 Business District,Hyderabad,500089,False,Price negotiation,Telangana,20,Technical Lead,False,False,Conf,Lost
+EU_000160,CUST_3669,2025-06-24,Electronics,875 Corporate Plaza,Ahmedabad,885342,True,,Gujarat,5,Assistant Manager,False,True,CSR-Act,Qualified
+EU_000161,CUST_4666,2025-06-19,Automotive,259 Corporate Plaza,Mumbai,400001,False,Technical discussion,Maharashtra,8,Manager,False,False,Conf,Qualified
+EU_000162,CUST_7131,2025-06-14,Process Engineering,575 Corporate Plaza,Pune,411014,False,Quote provided,Maharashtra,2,Design Engineer,False,False,CSR-Act,Open
+EU_000163,CUST_1930,2025-06-29,Energy,825 Corporate Plaza,Ahmedabad,787991,False,Technical discussion,Gujarat,10,CAE Engineer,False,True,Del-Exb,Qualified
+EU_000164,CUST_4111,2025-06-19,R&D,352 Industrial Area,Ahmedabad,538897,False,Technical discussion,Gujarat,10,Other,False,True,Del-Exb,Lost
+EU_000165,CUST_6820,2025-06-13,Simulation,229 Business District,Pune,411006,False,,Maharashtra,10,CAE Engineer,False,False,CD,Won
+EU_000166,CUST_9199,2025-06-12,Electronics,123 IT Hub,Mumbai,400070,False,Demo scheduled,Maharashtra,1,Project Manager,False,True,Web,Lost
+EU_000167,CUST_6134,2025-06-08,Electrical,650 Tech Park,Chennai,600032,True,Demo scheduled,Tamil Nadu,8,Program Manager,False,True,Int-WB,Lost
+EU_000168,CUST_7280,2025-06-05,R&D,5 Tech Park,Bengaluru,560002,True,Technical discussion,Karnataka,10,Technical Manager,False,False,IN-Exb,Lost
+EU_000169,CUST_3112,2025-06-17,R&D,106 IT Hub,Bengaluru,560100,False,Follow-up required,Karnataka,2,Sales,False,False,CSR-Act,Qualified
+EU_000170,CUST_6885,2025-06-16,Simulation,769 Industrial Area,Indore,649577,True,,Madhya Pradesh,15,Technical,True,True,WWS,Won
+EU_000171,CUST_9761,2025-06-03,Mechanical,639 Tech Park,Bangalore,560001,True,Technical discussion,Karnataka,2,Sales,False,True,Others,Won
+EU_000172,CUST_5933,2025-06-25,Process Engineering,431 Tech Park,Pune,411001,False,Price negotiation,Maharashtra,3,Manager,False,True,CV,Won
+EU_000173,CUST_6864,2025-06-02,Electronics,721 IT Hub,Bengaluru,560034,False,Follow-up required,Karnataka,1,Leadership,False,True,CM-WB,Qualified
+EU_000174,CUST_2475,2025-06-28,R&D,799 Corporate Plaza,Bengaluru,560001,True,Technical discussion,Karnataka,2,Lead Engineer,False,True,CD,Open
+EU_000175,CUST_7979,2025-06-04,Electronics,757 Tech Park,Bengaluru,560001,True,,Karnataka,1,Propulsion Engineer,True,True,Conf,Open
+EU_000176,CUST_2865,2025-06-05,Simulation,411 IT Hub,Indore,381342,False,Quote provided,Madhya Pradesh,15,Management,False,False,IN-Exb,Qualified
+EU_000177,CUST_8908,2025-06-21,Automotive,822 Corporate Plaza,Bangalore,560001,False,Follow-up required,Karnataka,15,Test Engineer,False,True,Del-Exb,Lost
+EU_000178,CUST_1202,2025-06-06,Mechanical,722 Corporate Plaza,Pune,411001,True,Technical discussion,Maharashtra,10,Propulsion Engineer,False,True,Partners,Lost
+EU_000179,CUST_1894,2025-06-26,Process Engineering,12 Industrial Area,Mumbai,400093,False,,Maharashtra,20,Other,False,True,IN-Exb,Qualified
+EU_000180,CUST_4850,2025-06-22,Process Engineering,81 IT Hub,Hyderabad,500016,False,,Telangana,20,Senior Manager,False,False,Conf,Won
+EU_000181,CUST_5990,2025-06-14,R&D,912 Corporate Plaza,Delhi,110025,True,Technical discussion,Delhi,20,Senior Engineer,False,False,Others,Lost
+EU_000182,CUST_2596,2025-06-20,Simulation,778 Industrial Area,Coimbatore,687360,True,Quote provided,Tamil Nadu,10,Research,False,False,CV,Open
+EU_000183,CUST_4072,2025-06-03,Energy,124 IT Hub,Delhi,110025,True,Demo scheduled,Delhi,5,Project Manager,False,True,IN-Exb,Qualified
+EU_000184,CUST_3205,2025-07-13,Mechanical,987 IT Hub,Mumbai,400093,True,Price negotiation,Maharashtra,1,Design Engineer,False,False,Int-WB,Qualified
+EU_000185,CUST_6273,2025-07-13,R&D,517 IT Hub,Gurgaon,122050,False,Price negotiation,Delhi,5,Quality Engineer,False,False,CSR-Act,Qualified
+EU_000186,CUST_4560,2025-07-20,Process Engineering,206 Industrial Area,Gurgaon,122022,False,Technical discussion,Haryana,10,Scientist,False,True,CM-WB,Lost
+EU_000187,CUST_7839,2025-07-15,Mechanical,691 Corporate Plaza,Mumbai,400093,False,,Maharashtra,15,Test Engineer,False,True,Others,Qualified
+EU_000188,CUST_2016,2025-07-17,Electronics,708 Business District,Mumbai,400001,True,,Maharashtra,1,Lead Engineer,False,False,I&D,Lost
+EU_000189,CUST_7349,2025-07-09,Manufacturing,427 Business District,Vizag,507777,True,Initial contact,Andhra Pradesh,8,Senior Manager,False,False,WWS,Open
+EU_000190,CUST_4063,2025-07-18,Mechanical,986 Industrial Area,Vizag,874320,True,Demo scheduled,Andhra Pradesh,1,Senior Engineer,False,False,Web,Lost
+EU_000191,CUST_1833,2025-07-28,Mechanical,793 Corporate Plaza,Hyderabad,500001,False,Demo scheduled,Telangana,10,Propulsion Engineer,False,True,Web,Won
+EU_000192,CUST_6437,2025-07-31,Mechanical,340 Business District,Gurgaon,122022,False,Follow-up required,Haryana,20,Project Manager,False,True,I&D,Open
+EU_000193,CUST_7248,2025-07-01,Mechanical,938 Tech Park,Mumbai,400070,False,Quote provided,Maharashtra,8,Propulsion Engineer,False,False,CD,Won
+EU_000194,CUST_9736,2025-07-22,Automotive,8 Tech Park,Mumbai,400013,True,Technical discussion,Maharashtra,5,Development Engineer,False,False,I&D,Lost
+EU_000195,CUST_8523,2025-07-24,Process Engineering,735 Business District,Mumbai,400093,True,Initial contact,Maharashtra,2,Manager,False,True,Int-WB,Lost
+EU_000196,CUST_2938,2025-07-04,Mechanical,548 Tech Park,Kochi,506881,True,,Kerala,1,Senior Manager,False,True,Conf,Won
+EU_000197,CUST_8765,2025-07-22,Manufacturing,161 Corporate Plaza,Mumbai,400051,True,Follow-up required,Maharashtra,15,Manager,False,False,Del-Exb,Lost
+EU_000198,CUST_3019,2025-07-29,R&D,43 Tech Park,Mumbai,400093,False,Price negotiation,Maharashtra,2,Management,False,False,WWS,Qualified
+EU_000199,CUST_2877,2025-07-18,Sales/Management,186 Corporate Plaza,Vizag,249375,True,,Andhra Pradesh,20,Leadership,False,True,CSR-Act,Won
+EU_000200,CUST_2639,2025-07-25,R&D,292 Corporate Plaza,Bangalore,560100,True,Follow-up required,Karnataka,10,CAE Engineer,False,False,Int-WB,Open
+EU_000201,CUST_5033,2025-07-09,R&D,805 Industrial Area,Bangalore,560068,False,Quote provided,Karnataka,10,Propulsion Engineer,False,False,CD,Qualified
+EU_000202,CUST_3293,2025-07-25,Sales/Management,913 Corporate Plaza,Hyderabad,500032,True,Quote provided,Telangana,2,FEA Engineer,False,True,CV,Won
+EU_000203,CUST_9842,2025-07-21,Electronics,484 Industrial Area,Indore,524814,False,Demo scheduled,Madhya Pradesh,5,Development Engineer,False,False,Web,Qualified
+EU_000204,CUST_3717,2025-07-11,R&D,776 Corporate Plaza,Bengaluru,560034,True,Demo scheduled,Karnataka,3,Quality Engineer,True,False,Conf,Won
+EU_000205,CUST_9485,2025-07-04,Electronics,930 Business District,Pune,411006,False,Demo scheduled,Maharashtra,20,Project Manager,False,True,Del-Exb,Open
+EU_000206,CUST_7171,2025-07-10,Sales/Management,670 IT Hub,Chennai,600119,False,Price negotiation,Tamil Nadu,2,Program Manager,False,False,WWS,Qualified
+EU_000207,CUST_3713,2025-07-14,R&D,236 Tech Park,Hyderabad,500032,False,Follow-up required,Telangana,3,Technical,False,True,Del-Exb,Lost
+EU_000208,CUST_7732,2025-07-06,Mechanical,23 Industrial Area,Hyderabad,500089,True,Follow-up required,Telangana,3,Program Manager,True,True,Others,Lost
+EU_000209,CUST_8359,2025-07-15,Electronics,622 IT Hub,Bangalore,560068,False,Follow-up required,Karnataka,5,Leadership,False,True,IN-Exb,Lost
+EU_000210,CUST_4765,2025-07-01,R&D,388 IT Hub,Chennai,600028,True,Initial contact,Tamil Nadu,1,Senior Engineer,False,False,Web,Won
+EU_000211,CUST_8901,2025-07-31,R&D,676 Industrial Area,Chennai,600113,True,,Tamil Nadu,15,Research,False,False,Others,Qualified
+EU_000212,CUST_8817,2025-07-24,Electronics,785 Industrial Area,Pune,411028,True,Quote provided,Maharashtra,15,FEA Engineer,False,True,CM-WB,Won
+EU_000213,CUST_3535,2025-07-29,Simulation,437 Corporate Plaza,Bengaluru,560068,False,Quote provided,Karnataka,15,Technical Lead,False,False,Del-Exb,Qualified
+EU_000214,CUST_8925,2025-07-24,Automotive,260 Business District,Kochi,678923,False,,Kerala,15,Development Engineer,False,True,CM-WB,Lost
+EU_000215,CUST_1852,2025-07-09,Electrical,165 IT Hub,Mumbai,400013,True,,Maharashtra,2,Scientist,False,False,Int-WB,Qualified
+EU_000216,CUST_9536,2025-07-17,Electronics,294 Corporate Plaza,Hyderabad,500008,True,,Telangana,3,Simulation,False,False,Others,Lost
+EU_000217,CUST_3776,2025-07-25,R&D,691 Tech Park,Vizag,399899,False,Follow-up required,Andhra Pradesh,1,CAE Engineer,False,True,CSR-Act,Qualified
+EU_000218,CUST_2477,2025-07-06,Electronics,563 Business District,Pune,411028,False,Quote provided,Maharashtra,8,Research,False,True,CD,Qualified
+EU_000219,CUST_6570,2025-08-17,R&D,970 Tech Park,Hyderabad,500008,False,Price negotiation,Telangana,8,Structural Engineer,False,False,Int-WB,Qualified
+EU_000220,CUST_2904,2025-08-30,Process Engineering,265 Tech Park,Coimbatore,913274,False,Technical discussion,Tamil Nadu,5,Technical,False,True,IN-Exb,Open
+EU_000221,CUST_6603,2025-08-04,Electronics,78 Corporate Plaza,Hyderabad,500081,True,Demo scheduled,Telangana,10,Senior Manager,False,False,Web,Lost
+EU_000222,CUST_6833,2025-08-28,Energy,160 Tech Park,Bangalore,560002,True,Initial contact,Karnataka,20,CAE Engineer,False,True,CD,Open
+EU_000223,CUST_5591,2025-08-21,Automotive,408 Industrial Area,Pune,411045,True,Initial contact,Maharashtra,15,Scientist,False,True,CV,Open
+EU_000224,CUST_1137,2025-08-10,R&D,13 Industrial Area,Mumbai,400013,False,Price negotiation,Maharashtra,2,Propulsion Engineer,False,False,Web,Open
+EU_000225,CUST_7099,2025-08-27,Manufacturing,374 IT Hub,Pune,411045,False,Demo scheduled,Maharashtra,3,Principal Engineer,False,True,I&D,Open
+EU_000226,CUST_8749,2025-08-21,Energy,826 Tech Park,Vizag,553214,True,Demo scheduled,Andhra Pradesh,20,Management,False,False,CSR-Act,Open
+EU_000227,CUST_8807,2025-08-17,Mechanical,860 Tech Park,Chennai,600001,False,Technical discussion,Tamil Nadu,10,FEA Engineer,False,False,CV,Open
+EU_000228,CUST_3859,2025-08-20,Electronics,800 Business District,Pune,411001,False,Quote provided,Maharashtra,20,Development Engineer,False,False,I&D,Qualified
+EU_000229,CUST_7631,2025-08-07,Simulation,870 Tech Park,Pune,411057,True,Follow-up required,Maharashtra,10,Quality Engineer,False,False,Del-Exb,Open
+EU_000230,CUST_8377,2025-08-05,Mechanical,424 Industrial Area,Indore,775958,True,,Madhya Pradesh,1,Scientist,True,False,CM-WB,Won
+EU_000231,CUST_9584,2025-08-12,Process Engineering,784 Tech Park,Pune,411001,True,Quote provided,Maharashtra,3,Senior Manager,False,False,WWS,Lost
+EU_000232,CUST_6328,2025-08-25,Electronics,885 IT Hub,Thiruvananthapuram,756912,False,,Kerala,8,Simulation Engineer,False,True,CM-WB,Lost
+EU_000233,CUST_6073,2025-08-06,Process Engineering,931 Business District,Pune,411057,False,Price negotiation,Maharashtra,5,Development Engineer,False,False,CSR-Act,Open
+EU_000234,CUST_9767,2025-08-18,Electronics,9 IT Hub,Bangalore,560025,False,Quote provided,Karnataka,1,Technical Manager,False,False,Int-WB,Lost
+EU_000235,CUST_7385,2025-08-31,Electrical,849 IT Hub,Vizag,491794,True,Quote provided,Andhra Pradesh,2,Program Manager,False,True,CV,Open
+EU_000236,CUST_3238,2025-08-25,Electronics,297 Tech Park,Mumbai,400070,False,Price negotiation,Maharashtra,20,Management,False,False,WWS,Open
+EU_000237,CUST_1134,2025-08-30,Mechanical,239 Tech Park,Bengaluru,560068,True,Initial contact,Karnataka,20,Chief Engineer,False,False,CSR-Act,Qualified
+EU_000238,CUST_1918,2025-08-17,Electrical,273 IT Hub,Thiruvananthapuram,830789,True,Price negotiation,Kerala,20,Management,False,False,Others,Won
+EU_000239,CUST_4263,2024-12-11,Energy,472 Tech Park,Kolkata,503489,True,Demo scheduled,West Bengal,15,Engineering,False,False,Conf,Lost
+EU_000240,CUST_4255,2025-01-04,Electrical,370 Tech Park,Bengaluru,560100,True,Initial contact,Karnataka,5,Structural Engineer,False,False,Others,Lost
+EU_000241,CUST_8786,2025-05-08,Mechanical,705 Corporate Plaza,Indore,225461,True,Quote provided,Madhya Pradesh,2,Other,False,False,I&D,Open
+EU_000242,CUST_6690,2024-10-29,Automotive,825 IT Hub,Delhi,110016,True,Initial contact,Delhi,15,Propulsion Engineer,False,True,CSR-Act,Won
+EU_000243,CUST_6696,2024-10-24,Energy,332 IT Hub,Pune,411045,False,,Maharashtra,3,Development Engineer,True,False,CSR-Act,Open
+EU_000244,CUST_6965,2025-02-25,R&D,795 Corporate Plaza,Pune,411001,True,Quote provided,Maharashtra,2,Manager,False,False,WWS,Qualified
+EU_000245,CUST_1717,2024-10-22,Electronics,856 Industrial Area,Gurgaon,122015,True,,Haryana,1,Senior Engineer,False,False,WWS,Won
+EU_000246,CUST_2161,2025-03-09,Mechanical,14 Industrial Area,Mumbai,400059,False,,Maharashtra,2,Quality Engineer,False,True,Conf,Qualified
+EU_000247,CUST_9511,2025-04-30,Mechanical,100 Tech Park,Delhi,110048,True,Price negotiation,Haryana,15,Project Manager,True,True,CV,Qualified
+EU_000248,CUST_7579,2024-12-10,Electrical,517 Business District,Indore,475351,True,Price negotiation,Madhya Pradesh,20,Program Manager,False,False,CV,Open
+EU_000249,CUST_4504,2025-06-15,Sales/Management,385 Corporate Plaza,Kochi,901305,False,Quote provided,Kerala,20,Development Engineer,False,False,Others,Won
+EU_000250,CUST_4519,2025-02-08,Electronics,877 Business District,Indore,117094,True,,Madhya Pradesh,8,CAE Engineer,False,True,I&D,Won
+EU_000251,CUST_2505,2024-10-11,Electronics,585 IT Hub,Bangalore,560002,True,Technical discussion,Karnataka,2,Structural Engineer,False,False,Web,Qualified
+EU_000252,CUST_7251,2024-12-18,Mechanical,81 Tech Park,Indore,959324,False,Quote provided,Madhya Pradesh,15,Other,False,True,IN-Exb,Lost
+EU_000253,CUST_6231,2024-12-08,Electronics,553 Corporate Plaza,Indore,111989,True,Quote provided,Madhya Pradesh,5,Assistant Manager,False,False,IN-Exb,Won
+EU_000254,CUST_9980,2024-10-23,Electronics,409 Business District,Hyderabad,500032,True,Demo scheduled,Telangana,15,Assistant Manager,False,True,IN-Exb,Lost
+EU_000255,CUST_5034,2024-10-03,Electronics,249 Tech Park,Bangalore,560034,False,,Karnataka,15,Design Engineer,False,True,I&D,Qualified
+EU_000256,CUST_3773,2024-11-03,R&D,359 Corporate Plaza,Hyderabad,500008,False,Price negotiation,Telangana,3,Structural Engineer,False,True,WWS,Open
+EU_000257,CUST_5713,2024-11-22,Automotive,15 Business District,Mumbai,400001,True,Quote provided,Maharashtra,20,Management,False,False,WWS,Lost
+EU_000258,CUST_7170,2025-04-18,R&D,597 Corporate Plaza,Chennai,600028,True,Quote provided,Tamil Nadu,3,Engineering,True,False,Others,Qualified
+EU_000259,CUST_2767,2024-12-30,Manufacturing,20 Business District,Bengaluru,560001,False,Follow-up required,Karnataka,15,Procurement,False,True,Conf,Qualified
+EU_000260,CUST_1651,2025-04-26,Electrical,254 Corporate Plaza,Vizag,192296,False,Quote provided,Andhra Pradesh,20,Manager,False,True,Others,Open
+EU_000261,CUST_7343,2025-07-07,Electrical,912 Tech Park,Hyderabad,500089,False,Follow-up required,Telangana,3,Sales,False,False,Del-Exb,Lost
+EU_000262,CUST_7987,2024-10-22,Mechanical,994 Business District,Pune,411045,False,Demo scheduled,Maharashtra,3,Lead Engineer,False,True,Int-WB,Lost
+EU_000263,CUST_3589,2025-06-14,Electrical,326 Tech Park,Ahmedabad,821978,True,Follow-up required,Gujarat,10,Management,False,True,CM-WB,Won
+EU_000264,CUST_3155,2025-08-28,Electronics,190 Tech Park,Kochi,531228,False,Price negotiation,Kerala,5,Research,False,True,Del-Exb,Won
+EU_000265,CUST_4014,2024-12-21,Electrical,873 IT Hub,Mumbai,400059,False,Demo scheduled,Maharashtra,3,Procurement,True,True,Partners,Won
+EU_000266,CUST_9027,2024-10-13,Energy,705 Business District,Kochi,333365,False,Follow-up required,Kerala,15,Chief Engineer,False,True,Int-WB,Qualified
+EU_000267,CUST_1694,2025-02-08,Process Engineering,899 Industrial Area,Kochi,741209,False,Technical discussion,Kerala,1,Chief Engineer,False,True,WWS,Open
+EU_000268,CUST_9470,2024-10-18,Mechanical,926 Industrial Area,Hyderabad,500016,False,,Telangana,20,Assistant Manager,True,True,IN-Exb,Lost
+EU_000269,CUST_8449,2025-03-14,Process Engineering,93 Business District,Hyderabad,500032,False,Technical discussion,Telangana,3,Leadership,False,True,I&D,Won
+EU_000270,CUST_3619,2024-11-15,Process Engineering,388 Corporate Plaza,Coimbatore,189450,False,Initial contact,Tamil Nadu,3,Scientist,False,True,Web,Lost
+EU_000271,CUST_5731,2024-10-15,Manufacturing,642 Industrial Area,Mumbai,400001,True,Follow-up required,Maharashtra,5,Technical,False,True,CD,Qualified
+EU_000272,CUST_8434,2024-10-21,Energy,420 IT Hub,Vizag,946677,True,Price negotiation,Andhra Pradesh,1,Technical Manager,False,False,Int-WB,Lost
+EU_000273,CUST_5889,2024-10-30,Automotive,340 Tech Park,Bangalore,560001,True,Initial contact,Karnataka,15,Other,False,True,Del-Exb,Open
+EU_000274,CUST_6901,2024-10-14,Electronics,954 Tech Park,Mumbai,400093,True,,Maharashtra,8,Other,False,False,I&D,Qualified
+EU_000275,CUST_4438,2025-08-07,R&D,713 Industrial Area,Noida,201307,True,Initial contact,Haryana,2,Design Engineer,False,False,Partners,Open
+EU_000276,CUST_9154,2025-01-06,Sales/Management,505 Industrial Area,Chennai,600113,True,Technical discussion,Tamil Nadu,8,Design Engineer,False,True,I&D,Won
+EU_000277,CUST_4478,2025-01-13,Electrical,12 Industrial Area,Bengaluru,560100,False,Quote provided,Karnataka,2,Simulation Engineer,False,False,IN-Exb,Won
+EU_000278,CUST_4178,2025-08-10,R&D,339 Business District,Hyderabad,500016,False,Demo scheduled,Telangana,1,Management,False,False,Web,Qualified
+EU_000279,CUST_5904,2025-08-05,Process Engineering,579 Business District,Vizag,451387,True,Follow-up required,Andhra Pradesh,10,Design Engineer,False,False,I&D,Lost
+EU_000280,CUST_2914,2024-11-07,Sales/Management,886 Business District,Bengaluru,560025,False,Technical discussion,Karnataka,1,Program Manager,False,True,CD,Lost
+EU_000281,CUST_4311,2024-12-24,Electrical,936 Tech Park,Hyderabad,500008,False,Price negotiation,Telangana,1,Assistant Manager,False,True,WWS,Open
+EU_000282,CUST_3174,2024-12-11,Electrical,211 Tech Park,Vizag,425434,False,Demo scheduled,Andhra Pradesh,2,Scientist,True,True,Conf,Qualified
+EU_000283,CUST_4285,2024-10-19,Manufacturing,198 Business District,Noida,201301,False,Price negotiation,Haryana,10,Procurement,False,True,CSR-Act,Lost
+EU_000284,CUST_6218,2025-03-02,Energy,278 Industrial Area,Bengaluru,560001,False,Price negotiation,Karnataka,5,Development Engineer,False,False,CV,Qualified
+EU_000285,CUST_7987,2024-10-03,Automotive,402 Industrial Area,Bengaluru,560034,False,Price negotiation,Karnataka,10,Senior Engineer,False,True,CM-WB,Won
+EU_000286,CUST_8709,2024-12-28,Energy,238 Industrial Area,Thiruvananthapuram,695370,True,,Kerala,8,Chief Engineer,False,False,Web,Open
+EU_000287,CUST_8556,2024-11-04,Mechanical,867 Industrial Area,Coimbatore,575301,False,,Tamil Nadu,10,Technical Manager,False,True,CV,Won
+EU_000288,CUST_7773,2024-12-20,Mechanical,245 Corporate Plaza,Mumbai,400001,True,Price negotiation,Maharashtra,3,Senior Manager,False,False,I&D,Open
+EU_000289,CUST_4869,2024-12-03,Process Engineering,178 Tech Park,Mumbai,400070,False,Initial contact,Maharashtra,20,Scientist,False,True,CD,Lost
+EU_000290,CUST_2483,2025-06-30,Electrical,223 Industrial Area,Pune,411001,True,,Maharashtra,3,Assistant Manager,False,False,CV,Open
+EU_000291,CUST_8122,2025-04-22,R&D,736 Business District,Chennai,600032,True,Price negotiation,Tamil Nadu,1,Structural Engineer,False,False,Web,Open
+EU_000292,CUST_1510,2025-04-09,Electrical,241 IT Hub,Chennai,600001,False,Technical discussion,Tamil Nadu,10,Structural Engineer,False,False,Partners,Qualified
+EU_000293,CUST_7835,2025-03-22,Process Engineering,158 Business District,Mumbai,400013,True,Follow-up required,Maharashtra,1,Simulation Engineer,True,True,CM-WB,Qualified
+EU_000294,CUST_7974,2025-08-11,Mechanical,639 Industrial Area,Bangalore,560001,False,Price negotiation,Karnataka,15,Other,False,False,Partners,Open
+EU_000295,CUST_5411,2024-10-15,Process Engineering,421 Corporate Plaza,Pune,411045,False,Initial contact,Maharashtra,1,Design Engineer,False,False,I&D,Qualified
+EU_000296,CUST_2449,2024-10-18,Manufacturing,252 IT Hub,Noida,201314,True,Technical discussion,Delhi,8,Design Engineer,False,False,CV,Won
+EU_000297,CUST_5738,2024-12-09,R&D,172 Tech Park,Chennai,600032,False,Technical discussion,Tamil Nadu,8,Structural Engineer,False,True,Int-WB,Won
+EU_000298,CUST_2259,2024-11-29,Manufacturing,872 Business District,Hyderabad,500089,False,Follow-up required,Telangana,8,Design Engineer,False,False,Others,Won
+EU_000299,CUST_4869,2024-10-12,Mechanical,497 Industrial Area,Chennai,600119,True,Quote provided,Tamil Nadu,2,Sales,False,True,CD,Qualified
+EU_000300,CUST_1890,2025-03-15,Energy,658 Business District,Kolkata,792759,True,Initial contact,West Bengal,3,Simulation Engineer,False,False,CSR-Act,Qualified
+EU_000301,CUST_8122,2025-01-22,Mechanical,13 Business District,Vizag,345011,False,Demo scheduled,Andhra Pradesh,10,Design Engineer,False,True,I&D,Open
+EU_000302,CUST_5183,2025-02-05,Simulation,671 Corporate Plaza,Kochi,740140,False,Demo scheduled,Kerala,5,Technical Lead,False,True,CV,Open
+EU_000303,CUST_9605,2025-02-04,Automotive,107 IT Hub,Bangalore,560025,False,Follow-up required,Karnataka,8,Technical Lead,False,True,Others,Won
+EU_000304,CUST_2415,2024-11-10,Manufacturing,877 Corporate Plaza,Chennai,600119,True,Demo scheduled,Tamil Nadu,3,Technical Lead,False,True,CSR-Act,Open
+EU_000305,CUST_5216,2024-12-11,R&D,166 Tech Park,Bengaluru,560100,False,,Karnataka,1,Propulsion Engineer,False,False,Others,Open
+EU_000306,CUST_9061,2024-12-21,Energy,112 Industrial Area,Ahmedabad,286572,False,Follow-up required,Gujarat,2,Program Manager,False,False,I&D,Won
+EU_000307,CUST_1014,2025-08-09,Energy,956 Tech Park,Chennai,600119,False,Quote provided,Tamil Nadu,3,Management,False,False,Int-WB,Won
+EU_000308,CUST_8898,2024-10-21,R&D,125 Corporate Plaza,Pune,411028,False,Quote provided,Maharashtra,8,Senior Manager,False,True,Conf,Open
+EU_000309,CUST_4129,2025-05-02,Process Engineering,307 IT Hub,Pune,411014,True,Technical discussion,Maharashtra,10,Senior Manager,False,False,CM-WB,Lost
+EU_000310,CUST_6041,2024-11-25,Manufacturing,512 Corporate Plaza,Bangalore,560001,False,Initial contact,Karnataka,1,Development Engineer,False,False,IN-Exb,Won
+EU_000311,CUST_3440,2024-12-09,Manufacturing,759 Corporate Plaza,Bangalore,560100,True,Initial contact,Karnataka,1,Scientist,False,False,Del-Exb,Won
+EU_000312,CUST_6035,2024-12-15,Mechanical,841 Tech Park,Chennai,600001,False,Price negotiation,Tamil Nadu,3,Assistant Manager,False,True,I&D,Won
+EU_000313,CUST_6312,2025-01-04,R&D,124 Corporate Plaza,Chennai,600008,True,Quote provided,Tamil Nadu,5,Senior Manager,False,True,Conf,Won
+EU_000314,CUST_1666,2024-12-29,Manufacturing,137 Tech Park,Bangalore,560034,False,,Karnataka,3,CAE Engineer,False,True,Others,Won
+EU_000315,CUST_3079,2024-12-02,R&D,212 Industrial Area,Bengaluru,560100,False,Price negotiation,Karnataka,20,Technical Manager,False,True,Int-WB,Won
+EU_000316,CUST_4860,2025-03-14,Electronics,197 Tech Park,Mumbai,400059,True,Price negotiation,Maharashtra,10,Manager,False,True,CD,Lost
+EU_000317,CUST_1885,2024-10-10,Manufacturing,661 Business District,Bangalore,560001,False,Follow-up required,Karnataka,15,Assistant Manager,False,False,Others,Won
+EU_000318,CUST_4855,2025-01-29,Mechanical,739 IT Hub,Vizag,284431,False,Demo scheduled,Andhra Pradesh,5,Senior Engineer,False,False,WWS,Won
+EU_000319,CUST_8716,2025-04-22,Mechanical,600 IT Hub,Bengaluru,560002,True,Demo scheduled,Karnataka,3,Research,False,False,Web,Qualified
+EU_000320,CUST_1525,2024-12-04,R&D,709 Corporate Plaza,Pune,411057,True,Quote provided,Maharashtra,3,Lead Engineer,False,False,Partners,Lost
+EU_000321,CUST_2416,2025-07-20,Sales/Management,422 Corporate Plaza,Kolkata,409499,False,,West Bengal,5,Leadership,False,False,CSR-Act,Won
+EU_000322,CUST_3440,2024-10-28,Electronics,936 Corporate Plaza,Kolkata,359870,True,Demo scheduled,West Bengal,1,Other,False,True,Partners,Qualified
+EU_000323,CUST_7662,2024-10-29,Electrical,973 Industrial Area,Mumbai,400001,True,Quote provided,Maharashtra,8,Manager,False,True,Others,Qualified
+EU_000324,CUST_8598,2025-01-06,R&D,791 Industrial Area,Bangalore,560100,False,Follow-up required,Karnataka,10,Chief Engineer,False,True,Del-Exb,Won
+EU_000325,CUST_9887,2025-07-26,R&D,590 Industrial Area,Mumbai,400051,True,Price negotiation,Maharashtra,10,Other,False,True,CV,Open
+EU_000326,CUST_2097,2024-11-06,Mechanical,575 Industrial Area,Noida,201305,True,Quote provided,Haryana,5,Development Engineer,False,False,CM-WB,Lost
+EU_000327,CUST_1892,2024-11-28,Manufacturing,65 Business District,Kolkata,436030,False,Demo scheduled,West Bengal,20,FEA Engineer,False,True,CD,Open
+EU_000328,CUST_2430,2024-11-08,Energy,83 IT Hub,Hyderabad,500089,True,Quote provided,Telangana,2,Technical,False,True,CM-WB,Lost
+EU_000329,CUST_3163,2024-11-12,Electronics,486 Business District,Bangalore,560068,False,Demo scheduled,Karnataka,1,Development Engineer,False,True,Others,Lost
+EU_000330,CUST_8965,2025-04-08,Electrical,608 Corporate Plaza,Vizag,775987,False,Demo scheduled,Andhra Pradesh,8,Propulsion Engineer,False,False,Web,Open
+EU_000331,CUST_3725,2024-12-07,Automotive,634 Industrial Area,Hyderabad,500016,False,Follow-up required,Telangana,3,Chief Engineer,False,True,Web,Lost
+EU_000332,CUST_1568,2025-06-09,R&D,682 Business District,Hyderabad,500081,False,Follow-up required,Telangana,10,Development Engineer,False,True,CV,Open
+EU_000333,CUST_1070,2024-11-12,Manufacturing,994 Corporate Plaza,Bengaluru,560034,False,Technical discussion,Karnataka,8,Management,False,False,IN-Exb,Lost
+EU_000334,CUST_2914,2025-06-01,Mechanical,316 Tech Park,Thiruvananthapuram,455136,False,Price negotiation,Kerala,5,Development Engineer,False,True,Conf,Won
+EU_000335,CUST_8298,2024-11-06,Electronics,694 Tech Park,Bangalore,560068,False,Follow-up required,Karnataka,20,Development Engineer,False,True,Del-Exb,Open
+EU_000336,CUST_6047,2025-01-04,Electronics,457 Corporate Plaza,Mumbai,400059,True,Follow-up required,Maharashtra,20,Simulation Engineer,False,False,IN-Exb,Qualified
+EU_000337,CUST_2410,2025-06-24,Electronics,148 Industrial Area,Mumbai,400059,False,Demo scheduled,Maharashtra,10,Other,False,True,Others,Qualified
+EU_000338,CUST_4264,2025-07-20,Process Engineering,191 IT Hub,Hyderabad,500032,False,Price negotiation,Telangana,20,Lead Engineer,False,False,CD,Qualified
+EU_000339,CUST_7834,2024-11-29,Energy,184 IT Hub,Bengaluru,560002,True,Initial contact,Karnataka,2,Structural Engineer,False,False,I&D,Open
+EU_000340,CUST_1287,2024-11-02,Electrical,866 Business District,Chennai,600032,True,Price negotiation,Tamil Nadu,1,Test Engineer,False,True,Conf,Lost
+EU_000341,CUST_2258,2025-01-17,Mechanical,527 Industrial Area,Hyderabad,500032,True,,Telangana,2,Design Engineer,False,True,CV,Open
+EU_000342,CUST_3354,2024-11-14,Electrical,14 Industrial Area,Ahmedabad,384645,False,Quote provided,Gujarat,20,Simulation Engineer,False,True,I&D,Lost
+EU_000343,CUST_2909,2024-12-30,Electrical,839 Industrial Area,Bangalore,560002,True,Demo scheduled,Karnataka,10,Senior Engineer,False,False,Web,Qualified
+EU_000344,CUST_2943,2025-06-22,Automotive,228 Industrial Area,Indore,648532,True,Technical discussion,Madhya Pradesh,5,Engineering,False,True,Web,Won
+EU_000345,CUST_1537,2024-12-29,Mechanical,813 Corporate Plaza,Bengaluru,560001,True,Demo scheduled,Karnataka,2,Technical Lead,False,True,I&D,Open
+EU_000346,CUST_6759,2025-05-22,Manufacturing,30 Tech Park,Bengaluru,560001,True,,Karnataka,8,Management,False,False,Conf,Lost
+EU_000347,CUST_9664,2025-06-13,Automotive,223 Industrial Area,Indore,353569,False,Follow-up required,Madhya Pradesh,1,Engineering,False,True,WWS,Qualified
+EU_000348,CUST_7948,2025-03-07,Automotive,220 Corporate Plaza,Chennai,600008,True,Demo scheduled,Tamil Nadu,2,Simulation,False,False,I&D,Qualified
+EU_000349,CUST_6375,2025-07-22,Process Engineering,506 Tech Park,Bangalore,560034,False,Quote provided,Karnataka,20,Research,False,False,Del-Exb,Qualified
+EU_000350,CUST_7020,2024-12-19,Energy,184 Tech Park,Pune,411014,False,Technical discussion,Maharashtra,2,Technical,False,True,I&D,Lost
+EU_000351,CUST_6548,2025-07-18,Electrical,206 Corporate Plaza,Mumbai,400070,False,Initial contact,Maharashtra,5,Project Manager,False,False,CSR-Act,Open
+EU_000352,CUST_5569,2024-11-10,Electrical,151 IT Hub,Kochi,473395,True,Initial contact,Kerala,8,Scientist,False,True,Del-Exb,Lost
+EU_000353,CUST_6356,2024-11-26,Mechanical,157 Business District,Mumbai,400001,True,,Maharashtra,2,Simulation,False,False,IN-Exb,Qualified
+EU_000354,CUST_9955,2025-08-15,Manufacturing,19 Tech Park,Mumbai,400059,False,Initial contact,Maharashtra,15,Development Engineer,False,False,CD,Qualified
+EU_000355,CUST_6119,2025-04-17,Automotive,733 IT Hub,Bangalore,560068,False,,Karnataka,2,Lead Engineer,False,False,Del-Exb,Qualified
+EU_000356,CUST_6779,2025-03-22,R&D,785 Business District,Bangalore,560068,False,Initial contact,Karnataka,1,Senior Manager,False,True,Conf,Open
+EU_000357,CUST_6855,2024-11-17,R&D,422 Business District,Indore,128206,True,Technical discussion,Madhya Pradesh,5,Simulation Engineer,False,False,Int-WB,Won
+EU_000358,CUST_7921,2025-02-27,R&D,582 Corporate Plaza,Noida,201301,False,Quote provided,Haryana,1,Chief Engineer,False,True,Conf,Qualified
+EU_000359,CUST_6504,2024-12-10,Energy,509 Corporate Plaza,Hyderabad,500081,False,Follow-up required,Telangana,8,Project Manager,False,False,WWS,Qualified
+EU_000360,CUST_7586,2024-10-05,Electronics,824 Industrial Area,Bengaluru,560068,True,Technical discussion,Karnataka,2,Test Engineer,False,False,I&D,Qualified
+EU_000361,CUST_9846,2024-10-08,Process Engineering,321 Industrial Area,Hyderabad,500001,False,Demo scheduled,Telangana,8,Simulation,False,False,Del-Exb,Lost
+EU_000362,CUST_8106,2025-02-15,Manufacturing,958 Corporate Plaza,Vizag,295600,True,Price negotiation,Andhra Pradesh,5,Development Engineer,False,True,WWS,Lost
+EU_000363,CUST_5373,2025-04-23,Electronics,844 Business District,Ahmedabad,985126,True,Quote provided,Gujarat,5,Principal Engineer,False,True,Web,Lost
+EU_000364,CUST_4309,2025-08-13,Mechanical,164 Business District,Hyderabad,500032,True,Initial contact,Telangana,8,Assistant Manager,False,False,Del-Exb,Lost
+EU_000365,CUST_6143,2024-10-21,Automotive,617 Business District,Bengaluru,560100,True,Demo scheduled,Karnataka,10,Research,False,True,Partners,Lost
+EU_000366,CUST_9605,2024-10-25,R&D,258 IT Hub,Chennai,600119,True,Follow-up required,Tamil Nadu,2,Test Engineer,False,False,Conf,Qualified
+EU_000367,CUST_8200,2025-04-06,Automotive,419 Business District,Kolkata,543410,True,Demo scheduled,West Bengal,10,FEA Engineer,False,True,Conf,Qualified
+EU_000368,CUST_6049,2025-01-18,Simulation,22 Corporate Plaza,Bangalore,560025,True,,Karnataka,1,Simulation Engineer,False,True,CSR-Act,Qualified
+EU_000369,CUST_7364,2024-10-15,R&D,9 IT Hub,Mumbai,400051,False,Quote provided,Maharashtra,2,Technical,False,True,CSR-Act,Lost
+EU_000370,CUST_9055,2024-11-22,Energy,483 IT Hub,Gurgaon,122050,False,Technical discussion,Haryana,15,Senior Engineer,False,True,Web,Open
+EU_000371,CUST_4010,2025-08-20,Manufacturing,646 IT Hub,Hyderabad,500032,True,Initial contact,Telangana,15,Assistant Manager,False,False,Conf,Won
+EU_000372,CUST_8397,2025-08-29,R&D,490 Industrial Area,Bangalore,560068,False,Follow-up required,Karnataka,10,Propulsion Engineer,False,True,I&D,Qualified
+EU_000373,CUST_4747,2024-12-28,Automotive,929 Tech Park,Pune,411028,False,Follow-up required,Maharashtra,8,Scientist,False,True,Others,Qualified
+EU_000374,CUST_1231,2025-08-09,Electronics,736 Corporate Plaza,Chennai,600028,False,,Tamil Nadu,20,Research,False,False,I&D,Lost
+EU_000375,CUST_4385,2024-12-09,Manufacturing,615 Industrial Area,Kolkata,952924,False,Technical discussion,West Bengal,5,Principal Engineer,False,False,IN-Exb,Lost
+EU_000376,CUST_2404,2025-04-09,Simulation,11 IT Hub,Hyderabad,500008,True,,Telangana,10,Chief Engineer,False,False,Del-Exb,Lost
+EU_000377,CUST_6453,2025-02-23,Automotive,954 Industrial Area,Kochi,871861,False,Quote provided,Kerala,1,Assistant Manager,False,False,Partners,Open
+EU_000378,CUST_8669,2025-04-09,Electronics,136 Tech Park,Chennai,600001,False,Technical discussion,Tamil Nadu,15,Propulsion Engineer,True,False,Others,Lost
+EU_000379,CUST_5321,2025-06-29,Mechanical,530 Business District,Hyderabad,500089,False,Follow-up required,Telangana,10,Sales,False,False,IN-Exb,Lost
+EU_000380,CUST_4000,2024-10-05,Automotive,37 IT Hub,Mumbai,400093,False,Follow-up required,Maharashtra,20,CAE Engineer,False,False,Others,Qualified
+EU_000381,CUST_3025,2024-11-23,Energy,358 Tech Park,Mumbai,400070,True,,Maharashtra,8,Management,True,False,Int-WB,Lost
+EU_000382,CUST_9161,2024-12-07,R&D,694 Tech Park,Bengaluru,560068,False,Initial contact,Karnataka,8,Leadership,False,True,Partners,Open
+EU_000383,CUST_8439,2024-11-14,Mechanical,644 Business District,Bengaluru,560025,True,Quote provided,Karnataka,1,Technical,False,False,Conf,Lost
+EU_000384,CUST_7248,2025-08-14,R&D,95 IT Hub,Bengaluru,560100,False,Follow-up required,Karnataka,5,Quality Engineer,False,False,I&D,Won
+EU_000385,CUST_6080,2024-10-27,Electrical,926 Corporate Plaza,Gurgaon,122018,True,Quote provided,Haryana,2,Principal Engineer,False,True,CD,Qualified
+EU_000386,CUST_4053,2025-07-29,Energy,445 IT Hub,Thiruvananthapuram,381521,True,Initial contact,Kerala,10,Procurement,False,True,Del-Exb,Lost
+EU_000387,CUST_8825,2024-12-13,Electronics,308 Industrial Area,Vizag,760141,True,Technical discussion,Andhra Pradesh,8,Senior Engineer,False,False,CSR-Act,Won
+EU_000388,CUST_5151,2025-01-31,Mechanical,364 Business District,Bengaluru,560068,True,,Karnataka,1,Test Engineer,False,True,IN-Exb,Lost
+EU_000389,CUST_8371,2025-05-25,Simulation,639 Business District,Delhi,110025,False,,Delhi,3,Chief Engineer,False,True,CM-WB,Open
+EU_000390,CUST_8539,2025-07-18,Energy,709 IT Hub,Noida,201309,False,Quote provided,Haryana,10,Technical Manager,False,False,IN-Exb,Open
+EU_000391,CUST_4428,2024-11-08,R&D,493 Industrial Area,Bangalore,560001,True,Demo scheduled,Karnataka,5,Engineering,False,True,CD,Qualified
+EU_000392,CUST_4975,2025-07-16,Manufacturing,207 Business District,Bangalore,560002,False,Initial contact,Karnataka,10,Chief Engineer,False,False,CD,Open
+EU_000393,CUST_4799,2024-11-11,R&D,732 Tech Park,Pune,411028,True,Demo scheduled,Maharashtra,10,Technical,False,False,Del-Exb,Qualified
+EU_000394,CUST_3643,2025-03-27,Manufacturing,295 Industrial Area,Noida,201309,False,Quote provided,Haryana,20,Manager,False,True,Int-WB,Open
+EU_000395,CUST_8738,2025-03-20,Electrical,819 Industrial Area,Thiruvananthapuram,237529,True,Quote provided,Kerala,2,Procurement,False,True,Web,Lost
+EU_000396,CUST_1770,2024-11-19,Electronics,19 Business District,Pune,411001,False,Quote provided,Maharashtra,3,Development Engineer,True,True,Conf,Qualified
+EU_000397,CUST_1764,2024-10-21,Mechanical,789 Corporate Plaza,Bangalore,560001,False,Follow-up required,Karnataka,2,Procurement,False,False,IN-Exb,Qualified
+EU_000398,CUST_3736,2025-03-28,Process Engineering,646 Tech Park,Noida,201309,True,Quote provided,Delhi,3,Technical Lead,False,False,IN-Exb,Qualified
+EU_000399,CUST_7811,2025-03-02,Electrical,788 Tech Park,Noida,201314,True,,Delhi,20,Technical,False,True,I&D,Open
+EU_000400,CUST_7909,2025-07-11,Automotive,807 Industrial Area,Pune,411014,True,,Maharashtra,15,Scientist,False,False,CD,Open
+EU_000401,CUST_3692,2024-11-11,Energy,445 Tech Park,Thiruvananthapuram,252656,False,,Kerala,1,Senior Manager,False,True,Int-WB,Won
+EU_000402,CUST_6638,2025-07-09,Electrical,9 Business District,Vizag,410089,True,Technical discussion,Andhra Pradesh,15,Procurement,False,True,CV,Qualified
+EU_000403,CUST_7389,2025-05-27,Electrical,743 Industrial Area,Mumbai,400059,False,Follow-up required,Maharashtra,2,Propulsion Engineer,False,False,CV,Open
+EU_000404,CUST_7926,2024-11-01,Energy,518 Tech Park,Gurgaon,122001,True,,Delhi,10,Sales,False,False,I&D,Won
+EU_000405,CUST_9737,2024-11-08,Mechanical,865 Corporate Plaza,Noida,201305,True,Quote provided,Haryana,8,CAE Engineer,False,True,CM-WB,Qualified
+EU_000406,CUST_8443,2024-12-02,Electronics,101 Industrial Area,Bangalore,560001,False,,Karnataka,15,Procurement,True,False,Web,Qualified
+EU_000407,CUST_5320,2024-10-07,Process Engineering,599 IT Hub,Bengaluru,560025,False,Demo scheduled,Karnataka,20,Senior Manager,False,False,Web,Lost
+EU_000408,CUST_8461,2024-12-05,R&D,485 Tech Park,Pune,411057,True,Price negotiation,Maharashtra,10,Project Manager,False,True,Int-WB,Qualified
+EU_000409,CUST_7135,2024-10-16,Electronics,311 Business District,Hyderabad,500081,False,Initial contact,Telangana,3,Structural Engineer,False,True,CSR-Act,Open
+EU_000410,CUST_7841,2024-12-31,Electrical,493 Corporate Plaza,Mumbai,400059,False,Price negotiation,Maharashtra,20,Assistant Manager,False,False,CD,Lost
+EU_000411,CUST_2463,2024-11-23,Process Engineering,820 Corporate Plaza,Vizag,767376,False,Demo scheduled,Andhra Pradesh,5,Propulsion Engineer,False,False,CV,Won
+EU_000412,CUST_6060,2025-06-06,Automotive,575 Tech Park,Thiruvananthapuram,871660,True,Follow-up required,Kerala,1,Other,False,True,IN-Exb,Qualified
+EU_000413,CUST_5018,2024-10-31,Mechanical,850 Corporate Plaza,Bengaluru,560001,False,Initial contact,Karnataka,10,Project Manager,False,True,CD,Won
+EU_000414,CUST_2878,2025-02-19,Electrical,102 Corporate Plaza,Bangalore,560034,True,Quote provided,Karnataka,3,Senior Engineer,True,True,CSR-Act,Qualified
+EU_000415,CUST_7388,2024-11-19,Mechanical,102 Business District,Bengaluru,560068,True,Demo scheduled,Karnataka,10,Sales,False,True,Others,Lost
+EU_000416,CUST_5412,2025-07-31,R&D,63 Business District,Chennai,600113,False,Price negotiation,Tamil Nadu,15,Technical Lead,True,False,Del-Exb,Lost
+EU_000417,CUST_5990,2024-10-19,Energy,582 IT Hub,Delhi,110048,False,Initial contact,Haryana,5,Management,False,True,Conf,Lost
+EU_000418,CUST_5739,2024-10-23,Mechanical,669 Industrial Area,Vizag,544336,True,Initial contact,Andhra Pradesh,20,Chief Engineer,False,False,Del-Exb,Qualified
+EU_000419,CUST_2145,2025-02-26,Mechanical,308 Tech Park,Kolkata,713583,False,Technical discussion,West Bengal,2,Development Engineer,False,False,Partners,Lost
+EU_000420,CUST_6597,2024-11-18,Manufacturing,216 IT Hub,Hyderabad,500089,False,Initial contact,Telangana,3,Propulsion Engineer,False,True,Int-WB,Qualified
+EU_000421,CUST_9816,2025-06-03,R&D,84 Tech Park,Bengaluru,560100,True,,Karnataka,20,Simulation,False,False,Partners,Open
+EU_000422,CUST_1324,2025-01-28,Electronics,777 Business District,Mumbai,400001,False,Follow-up required,Maharashtra,2,CAE Engineer,False,False,IN-Exb,Lost
+EU_000423,CUST_1116,2025-08-04,Process Engineering,201 IT Hub,Pune,411014,True,,Maharashtra,8,Leadership,False,False,Web,Lost
+EU_000424,CUST_3087,2025-06-21,Electrical,266 Corporate Plaza,Chennai,600119,True,Price negotiation,Tamil Nadu,8,Senior Engineer,True,False,Del-Exb,Qualified
+EU_000425,CUST_5489,2025-03-14,Mechanical,125 Corporate Plaza,Pune,411057,False,Demo scheduled,Maharashtra,10,Principal Engineer,False,True,CM-WB,Lost
+EU_000426,CUST_1415,2024-12-17,Mechanical,756 Industrial Area,Pune,411045,False,Initial contact,Maharashtra,5,Senior Engineer,False,False,I&D,Won
+EU_000427,CUST_4905,2025-08-15,R&D,982 Business District,Pune,411001,True,,Maharashtra,10,Technical Manager,False,True,I&D,Qualified
+EU_000428,CUST_3089,2025-05-11,Automotive,64 IT Hub,Thiruvananthapuram,707056,True,Quote provided,Kerala,15,Senior Engineer,True,True,CSR-Act,Qualified
+EU_000429,CUST_7290,2024-10-09,R&D,476 IT Hub,Chennai,600032,True,Quote provided,Tamil Nadu,1,Chief Engineer,False,False,Int-WB,Lost
+EU_000430,CUST_5198,2025-04-25,Process Engineering,364 IT Hub,Bengaluru,560068,False,Technical discussion,Karnataka,20,Design Engineer,True,True,Others,Lost
+EU_000431,CUST_3385,2025-07-11,Electronics,151 IT Hub,Pune,411045,False,Price negotiation,Maharashtra,10,Development Engineer,False,True,CV,Lost
+EU_000432,CUST_4297,2024-11-28,Simulation,805 Tech Park,Chennai,600113,False,Follow-up required,Tamil Nadu,20,Project Manager,False,False,Int-WB,Open
+EU_000433,CUST_1691,2025-03-16,Electrical,508 Industrial Area,Indore,451965,True,Technical discussion,Madhya Pradesh,5,Chief Engineer,False,False,Int-WB,Lost
+EU_000434,CUST_6944,2024-11-26,Electronics,11 Tech Park,Mumbai,400051,False,Initial contact,Maharashtra,2,Manager,False,True,Del-Exb,Open
+EU_000435,CUST_6567,2025-06-09,Energy,868 Corporate Plaza,Bengaluru,560002,True,Follow-up required,Karnataka,5,Management,False,True,Others,Lost
+EU_000436,CUST_3807,2025-01-17,Manufacturing,964 Corporate Plaza,Bengaluru,560025,False,Technical discussion,Karnataka,2,Simulation Engineer,True,True,WWS,Qualified
+EU_000437,CUST_4098,2024-10-08,Mechanical,875 Corporate Plaza,Hyderabad,500081,False,,Telangana,3,Other,False,True,Del-Exb,Open
+EU_000438,CUST_2062,2025-08-18,Manufacturing,172 Corporate Plaza,Vizag,712454,False,,Andhra Pradesh,10,Technical Manager,False,False,Web,Open
+EU_000439,CUST_1599,2024-12-16,Mechanical,213 Industrial Area,Vizag,828246,True,Demo scheduled,Andhra Pradesh,5,Senior Manager,False,False,Partners,Qualified
+EU_000440,CUST_6760,2025-08-26,Electrical,236 Corporate Plaza,Hyderabad,500016,True,Demo scheduled,Telangana,10,Design Engineer,False,False,Partners,Qualified
+EU_000441,CUST_2243,2024-10-10,Automotive,368 Tech Park,Pune,411014,False,,Maharashtra,2,FEA Engineer,False,True,I&D,Won
+EU_000442,CUST_4123,2024-11-23,Simulation,723 Corporate Plaza,Bengaluru,560068,True,,Karnataka,8,FEA Engineer,False,False,Conf,Qualified
+EU_000443,CUST_7512,2024-11-22,Process Engineering,234 Industrial Area,Indore,894617,True,Demo scheduled,Madhya Pradesh,5,Management,False,False,CM-WB,Qualified
+EU_000444,CUST_1493,2025-08-18,R&D,384 Industrial Area,Bengaluru,560025,True,Quote provided,Karnataka,1,Chief Engineer,False,False,Conf,Lost
+EU_000445,CUST_1527,2025-07-24,Simulation,945 Industrial Area,Mumbai,400059,True,Quote provided,Maharashtra,15,Test Engineer,False,True,Partners,Won
+EU_000446,CUST_2527,2025-06-23,Electrical,176 Tech Park,Bangalore,560034,True,Initial contact,Karnataka,20,Structural Engineer,True,True,Partners,Open
+EU_000447,CUST_3815,2025-05-10,Energy,335 IT Hub,Hyderabad,500089,False,Follow-up required,Telangana,2,Manager,False,False,CM-WB,Won
+EU_000448,CUST_3601,2025-04-04,R&D,619 Corporate Plaza,Bangalore,560002,False,Price negotiation,Karnataka,5,Technical,False,False,CSR-Act,Lost
+EU_000449,CUST_6388,2024-11-04,Process Engineering,933 Corporate Plaza,Bangalore,560034,False,Demo scheduled,Karnataka,20,Scientist,False,True,CSR-Act,Qualified
+EU_000450,CUST_8079,2024-10-07,R&D,469 IT Hub,Mumbai,400051,True,Technical discussion,Maharashtra,2,Quality Engineer,False,True,WWS,Lost
+EU_000451,CUST_9085,2025-05-24,R&D,422 Corporate Plaza,Mumbai,400070,True,Quote provided,Maharashtra,2,Leadership,False,False,Partners,Qualified
+EU_000452,CUST_7244,2025-02-27,Automotive,352 IT Hub,Bangalore,560068,True,Demo scheduled,Karnataka,1,Chief Engineer,True,True,Conf,Qualified
+EU_000453,CUST_3643,2024-11-08,Manufacturing,175 Tech Park,Bengaluru,560001,True,Follow-up required,Karnataka,8,FEA Engineer,False,True,I&D,Won
+EU_000454,CUST_4541,2025-03-10,Mechanical,453 Tech Park,Bangalore,560034,True,Demo scheduled,Karnataka,8,Scientist,False,True,Others,Qualified
+EU_000455,CUST_1238,2024-12-18,Energy,346 Industrial Area,Kolkata,492843,True,Follow-up required,West Bengal,2,Manager,False,True,CM-WB,Lost
+EU_000456,CUST_4393,2024-11-02,Process Engineering,957 Corporate Plaza,Chennai,600001,False,Demo scheduled,Tamil Nadu,2,Quality Engineer,False,True,Conf,Open
+EU_000457,CUST_5562,2024-12-10,Energy,666 Corporate Plaza,Pune,411057,False,Initial contact,Maharashtra,2,Senior Engineer,False,False,CSR-Act,Qualified
+EU_000458,CUST_6440,2024-12-28,R&D,180 Business District,Noida,201305,False,Initial contact,Delhi,10,Lead Engineer,False,False,CV,Lost
+EU_000459,CUST_4990,2025-02-28,Electronics,635 Tech Park,Mumbai,400001,True,Follow-up required,Maharashtra,10,Principal Engineer,False,True,Web,Qualified
+EU_000460,CUST_1648,2024-12-10,Simulation,534 IT Hub,Bengaluru,560002,False,,Karnataka,1,Propulsion Engineer,False,False,Conf,Lost
+EU_000461,CUST_6269,2025-08-15,R&D,188 IT Hub,Bengaluru,560100,True,Initial contact,Karnataka,20,Scientist,True,True,Del-Exb,Lost
+EU_000462,CUST_8652,2025-03-31,Energy,319 Industrial Area,Gurgaon,122002,True,Follow-up required,Delhi,15,Principal Engineer,True,False,CSR-Act,Qualified
+EU_000463,CUST_7524,2024-11-28,Electrical,387 Industrial Area,Kolkata,385066,False,Demo scheduled,West Bengal,15,Procurement,False,False,IN-Exb,Lost
+EU_000464,CUST_9801,2025-02-27,Electrical,157 Corporate Plaza,Thiruvananthapuram,120773,True,Quote provided,Kerala,15,Sales,False,False,CSR-Act,Qualified
+EU_000465,CUST_1068,2024-11-16,Energy,14 Corporate Plaza,Pune,411001,False,Demo scheduled,Maharashtra,15,Project Manager,False,False,CM-WB,Open
+EU_000466,CUST_7304,2024-12-21,Mechanical,955 Corporate Plaza,Hyderabad,500089,True,Follow-up required,Telangana,15,Research,False,False,CV,Qualified
+EU_000467,CUST_8827,2024-10-05,Mechanical,36 Business District,Hyderabad,500089,True,Technical discussion,Telangana,3,Leadership,False,False,Del-Exb,Lost
+EU_000468,CUST_7297,2025-02-08,Mechanical,408 Corporate Plaza,Chennai,600113,True,Price negotiation,Tamil Nadu,5,Senior Engineer,False,True,Partners,Open
+EU_000469,CUST_2456,2024-12-25,R&D,112 Corporate Plaza,Chennai,600113,False,,Tamil Nadu,3,Principal Engineer,False,True,CM-WB,Qualified
+EU_000470,CUST_9600,2025-04-25,Automotive,427 Business District,Bengaluru,560002,False,Follow-up required,Karnataka,3,Principal Engineer,False,True,WWS,Qualified
+EU_000471,CUST_4143,2025-08-30,Automotive,266 IT Hub,Bengaluru,560034,False,Technical discussion,Karnataka,2,Program Manager,False,True,I&D,Open
+EU_000472,CUST_2651,2025-05-28,R&D,10 Tech Park,Bengaluru,560025,False,,Karnataka,1,Technical Manager,False,True,I&D,Lost
+EU_000473,CUST_8036,2025-05-19,Manufacturing,345 Business District,Bengaluru,560034,False,Quote provided,Karnataka,5,Propulsion Engineer,False,False,Partners,Won
+EU_000474,CUST_1420,2024-12-31,Process Engineering,617 Tech Park,Coimbatore,945435,False,Technical discussion,Tamil Nadu,5,Lead Engineer,False,False,CV,Qualified
+EU_000475,CUST_6333,2024-10-21,Mechanical,695 IT Hub,Bengaluru,560100,True,Price negotiation,Karnataka,20,Assistant Manager,False,True,Conf,Qualified
+EU_000476,CUST_3345,2024-11-22,R&D,891 Corporate Plaza,Thiruvananthapuram,790318,True,Follow-up required,Kerala,20,Project Manager,False,False,Del-Exb,Qualified
+EU_000477,CUST_2465,2024-10-08,Electronics,109 IT Hub,Pune,411001,True,Follow-up required,Maharashtra,10,Program Manager,False,False,WWS,Open
+EU_000478,CUST_4666,2024-12-03,Electrical,955 Corporate Plaza,Mumbai,400001,True,Technical discussion,Maharashtra,10,Procurement,False,False,Del-Exb,Qualified
+EU_000479,CUST_4082,2024-10-14,Automotive,763 Tech Park,Kolkata,371679,False,Follow-up required,West Bengal,10,Test Engineer,False,True,CSR-Act,Won
+EU_000480,CUST_9515,2025-08-10,Simulation,680 Corporate Plaza,Bangalore,560034,True,Initial contact,Karnataka,15,Management,False,False,Web,Open
+EU_000481,CUST_6245,2024-10-10,Electrical,317 Corporate Plaza,Thiruvananthapuram,813011,True,Quote provided,Kerala,20,Assistant Manager,False,True,CD,Open
+EU_000482,CUST_4687,2025-08-03,Automotive,718 Tech Park,Kochi,161669,True,,Kerala,20,Leadership,False,False,Del-Exb,Lost
+EU_000483,CUST_2176,2024-11-26,Mechanical,541 Business District,Vizag,511341,False,Technical discussion,Andhra Pradesh,5,Simulation,False,False,I&D,Lost
+EU_000484,CUST_3253,2024-11-04,Manufacturing,453 IT Hub,Chennai,600001,False,Follow-up required,Tamil Nadu,5,Test Engineer,False,True,CM-WB,Won
+EU_000485,CUST_3756,2024-12-05,R&D,949 Tech Park,Chennai,600001,True,Quote provided,Tamil Nadu,20,Simulation,True,True,CV,Open
+EU_000486,CUST_9005,2025-03-03,Mechanical,310 Corporate Plaza,Bangalore,560100,True,Technical discussion,Karnataka,15,Senior Manager,False,True,IN-Exb,Qualified
+EU_000487,CUST_2353,2024-10-26,Simulation,125 IT Hub,Kochi,388584,True,Initial contact,Kerala,20,Technical Lead,False,True,IN-Exb,Lost
+EU_000488,CUST_9806,2025-05-15,Electronics,190 IT Hub,Mumbai,400093,True,Demo scheduled,Maharashtra,20,Senior Engineer,True,True,Del-Exb,Won
+EU_000489,CUST_1641,2024-11-23,Electrical,132 Corporate Plaza,Chennai,600119,True,Technical discussion,Tamil Nadu,3,Research,False,True,I&D,Won
+EU_000490,CUST_5807,2025-07-31,Automotive,675 Corporate Plaza,Hyderabad,500081,False,Follow-up required,Telangana,20,Design Engineer,False,False,Int-WB,Lost
+EU_000491,CUST_3198,2025-08-15,Automotive,617 Corporate Plaza,Mumbai,400001,True,Price negotiation,Maharashtra,10,Project Manager,False,False,I&D,Open
+EU_000492,CUST_9780,2024-12-02,Mechanical,209 Tech Park,Mumbai,400013,False,Technical discussion,Maharashtra,5,Lead Engineer,False,True,Partners,Lost
+EU_000493,CUST_9707,2025-06-20,Electronics,113 Corporate Plaza,Pune,411028,False,Initial contact,Maharashtra,10,Technical Lead,False,False,Conf,Open
+EU_000494,CUST_3023,2025-01-03,Energy,180 Corporate Plaza,Bangalore,560025,False,Price negotiation,Karnataka,20,Technical Lead,False,False,CV,Open
+EU_000495,CUST_7597,2024-12-27,Energy,489 Corporate Plaza,Bengaluru,560002,True,Quote provided,Karnataka,1,Development Engineer,False,True,Del-Exb,Lost
+EU_000496,CUST_7852,2024-12-27,Manufacturing,724 IT Hub,Chennai,600119,True,Demo scheduled,Tamil Nadu,10,Other,False,False,CSR-Act,Qualified
+EU_000497,CUST_2476,2025-01-25,Mechanical,650 Tech Park,Mumbai,400013,True,Technical discussion,Maharashtra,5,Propulsion Engineer,False,True,Int-WB,Won
+EU_000498,CUST_8858,2024-11-17,Mechanical,510 Corporate Plaza,Hyderabad,500081,True,Demo scheduled,Telangana,1,Lead Engineer,False,True,CM-WB,Qualified
+EU_000499,CUST_5752,2025-05-06,Sales/Management,926 Industrial Area,Coimbatore,356089,True,Initial contact,Tamil Nadu,10,Program Manager,False,False,Others,Qualified
+EU_000500,CUST_8858,2025-08-03,Energy,307 IT Hub,Bangalore,560025,False,Quote provided,Karnataka,5,Research,False,True,CSR-Act,Won
