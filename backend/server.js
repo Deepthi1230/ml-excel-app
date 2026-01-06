@@ -9,8 +9,8 @@ const exceljs = require('exceljs');
 const app = express();
 const port = 8000;
 
-// Use CORS to allow requests from your React app (http://localhost:3000)
-app.use(cors({ origin: 'http://localhost:3000' }));
+// To this (Allow all):
+app.use(cors());
 app.use(express.json());
 
 // Set up Multer for file uploads
