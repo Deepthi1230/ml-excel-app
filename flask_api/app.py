@@ -207,8 +207,6 @@ def predict():
             traceback.print_exc()
             return jsonify({'error': str(e)}), 500
 
-if __name__ == '__main__':
-    app.run(debug=True, port=5000)
 @app.route('/')
 def home():
     return jsonify({
@@ -216,3 +214,6 @@ def home():
         "usage": "Send a POST request with an Excel file to /predict",
         "status": "online"
     })
+
+if __name__ == '__main__':
+    app.run(debug=True, port=5000)
